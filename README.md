@@ -1,116 +1,180 @@
 # ChronoShift
 
-## Track
+ChronoShift is a browser-based 2D timeline-shifting puzzle platformer. The player explores ancient temple rooms, switching between Past and Future timelines to change platforms, hazards, keys, and exit paths.
 
-Build a Game
+## Storyline
 
-## Problem Statement
+📖 Story
+The Temple Beyond Time
 
-Build a simple 2D puzzle game where the player can switch between two versions of the same room: **Past** and **Future**.
+For centuries, legends spoke of an ancient temple hidden beyond the edge of the known world—a place said to contain secrets older than civilization itself.
 
-Some platforms, doors, hazards, keys, or paths exist only in one timeline. The player must switch between timelines to solve puzzles and reach the exit.
+Most who searched for it never returned.
 
-The goal is to create a small but complete playable game with one strong core mechanic: **timeline switching**.
+You did.
 
-## Theme
+A renowned time traveler and explorer, you ventured deep into forgotten ruins in pursuit of a mystery whispered across generations: the truth behind time itself.
 
-You are trapped in a broken timeline. To escape, you must move between the Past and the Future, using objects from both timelines to solve puzzles.
+Buried beneath layers of stone, magic, and history, you discovered something humanity was never meant to see.
 
-## Core Requirements
+Ancient inscriptions revealed that time was not a straight line.
 
-Your project must include:
+The Past and the Future existed simultaneously, woven together by a powerful magical force hidden within the temple's heart.
 
-1. A controllable player character.
-2. At least **3 small levels or rooms**.
-3. A timeline switch mechanic:
-   - One key/button switches between Past and Future.
-   - Objects should visibly change between the two timelines.
-4. At least **3 object types**, such as:
-   - Platform
-   - Wall
-   - Key
-   - Door
-   - Spike or hazard
-   - Exit portal
-   - Collectible
-5. A clear win condition.
-6. A restart option if the player gets stuck or dies.
-7. Basic instructions for how to play.
+But the moment the truth was uncovered, the temple awakened.
 
-## Minimum Viable Product
+The ancient mechanisms protecting its secrets roared back to life.
 
-A successful MVP should have:
+Stone walls trembled.
 
-- A playable character.
-- Three short levels.
-- Past/Future switching.
-- Objects that behave differently across timelines.
-- A win screen or completion message.
+Hidden chambers collapsed.
 
-Simple shapes, placeholder art, and basic sound effects are acceptable.
+Mystical energies surged through forgotten corridors.
 
-## Example Mechanics
+The temple began tearing itself apart across both timelines.
 
-- A platform exists in the Past but is broken in the Future.
-- A locked door exists in the Future, but the key exists in the Past.
-- A spike trap appears only in one timeline.
-- The player must switch timelines mid-level to create a safe path.
-- Some walls become passable only in the Future.
+Now trapped inside a collapsing monument that exists in two different ages at once, your only chance of survival is to master the power hidden within.
 
-## Suggested Tech Stack
+⏳ Between Two Worlds
 
-You may use any stack, including:
+With the artifact you discovered, you can shift instantly between the Past and the Future.
 
-- Pygame
-- Godot
-- Unity
-- Phaser
-- HTML Canvas
-- JavaScript
-- Python
+The same room may appear completely different depending on when you exist.
 
-## Stretch Goals
+In the Past:
 
-- More levels
-- Timer or score
-- Limited number of timeline switches
-- Animated character
-- Sound effects
-- Background music
-- Collectibles
-- Level selection screen
-- More puzzle mechanics
+Ancient bridges remain strong and intact.
+Torches burn brightly, illuminating hidden paths.
+Sacred mechanisms still function.
+Long-lost structures stand untouched.
 
-## AI Tool Usage
+In the Future:
 
-You may use AI tools for:
+Bridges have crumbled into the abyss.
+Torches have become piles of cold ash.
+Walls have collapsed, revealing new routes.
+The temple lies in ruins, twisted by centuries of decay.
 
-- Code generation
-- Debugging
-- Art prompts
-- Level ideas
-- README writing
-- Refactoring
+Every decision becomes a puzzle.
 
-You must mention in your final README how AI tools were used.
+Every jump becomes a gamble.
 
-## Demo Expectations
+⚠️ Deadly Challenges
 
-Your final demo should show:
+The temple does not surrender its secrets easily.
 
-1. Player movement.
-2. Timeline switching.
-3. At least one puzzle solved using the Past/Future mechanic.
-4. Win or level completion screen.
-5. A brief explanation of how the timeline system works.
+Throughout your escape, you must survive:
 
-## Judging Focus
+Razor-sharp spike traps hidden beneath ancient floors.
+Massive magical trebuchets launching destructive projectiles.
+Crumbling platforms that exist only in one timeline.
+Moving enchanted stone blocks that shift and obstruct pathways.
+Collapsing chambers filled with temporal instability.
+Ancient magical barriers guarding forbidden knowledge.
 
-You will be judged on:
+One wrong step can send you plunging into darkness.
 
-- Completeness
-- Fun factor
-- Clarity of gameplay
-- Use of the timeline mechanic
-- Polish
-- Demo quality
+One mistimed timeline shift can trap you between collapsing structures.
+
+✨ Ancient Magic
+
+As you venture deeper into the temple, you will uncover remnants of a lost civilization that mastered temporal magic.
+
+Their creations still endure:
+
+Arcane teleporters powered by forgotten runes.
+Enchanted mechanisms capable of reshaping entire rooms.
+Temporal gateways linking distant locations.
+Reality-bending artifacts that defy the laws of physics.
+
+The deeper you travel, the clearer the truth becomes:
+
+The temple was never built to protect treasure.
+
+It was built to protect a secret.
+
+🏃 Escape Before Time Consumes You
+
+To survive, you must:
+
+Switch between timelines.
+Navigate deadly traps.
+Solve environmental puzzles.
+Harness ancient magic.
+Outsmart the temple itself.
+
+The Past holds the answers.
+
+The Future holds the consequences.
+
+And somewhere between them lies your only path to freedom.
+
+Welcome to ChronoShift.
+
+Master time. Escape the impossible. Uncover the truth. ⏳✨
+
+## Run Locally
+
+```bash
+npm start
+```
+
+Then open:
+
+```text
+http://localhost:5500
+```
+
+You can also open `index.html` directly in a browser.
+
+## Controls
+
+| Action | Keys |
+| --- | --- |
+| Move | `A` / `D` |
+| Jump | `W` |
+| Switch timeline | `E` |
+| Restart room | `R` |
+
+## Project Structure
+
+```text
+.
+├── assets
+│   ├── timeline-conflict-right.jpg
+│   └── aztec-temple-reference.jpg
+├── docs
+│   └── ARCHITECTURE.md
+├── index.html
+├── package.json
+├── scripts
+│   └── serve.mjs
+└── src
+    └── legacy modular source files
+```
+
+## Connections / Dependencies
+
+- No build step is required.
+- No audio file is required; adventurous background music is generated with the Web Audio API after the player clicks `Enter the Temple`.
+- The intro background image is stored locally at `assets/timeline-conflict-right.jpg`.
+- The HTML currently imports Google Fonts from `fonts.googleapis.com`. If the game must run fully offline, replace that import with local font files or CSS fallback fonts.
+
+## Deploy
+
+This can be deployed to any static host:
+
+- GitHub Pages
+- Netlify
+- Vercel
+- Cloudflare Pages
+
+For GitHub Pages, publish the repo root and use `index.html` as the entry point.
+
+## Repo Setup Checklist
+
+1. Confirm the repo remote URL.
+2. Commit the current files.
+3. Push to GitHub.
+4. Enable GitHub Pages or connect the repo to a static hosting provider.
+5. Optional: replace Google Fonts with local fonts for a fully offline build.
